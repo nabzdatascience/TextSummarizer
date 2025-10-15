@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Summarization</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Text Summarization</h1>
+        <div class="form-group">
+            <label for="input-text">Enter text to summarize:</label>
+            <textarea class="form-control" id="input-text" rows="5" placeholder="Enter text here"></textarea>
+        </div>
+        <button class="btn btn-primary" id="summarize-button">Summarize</button>
+        <div id="summary-container" class="mt-4"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
